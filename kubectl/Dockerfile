@@ -6,7 +6,7 @@
 # Use 1.36 because velero does not support newer glibc versions.
 FROM busybox:1.36.0-glibc
 
-ADD https://dl.k8s.io/release/v1.35.2/bin/linux/amd64/kubectl /usr/local/bin/
+ADD https://dl.k8s.io/release/v1.35.12/bin/linux/amd64/kubectl /usr/local/bin/
 
 # Delete sh and copy from /bin/busybox to create /bin/sh binary as a non-symbolic link
 RUN chmod +x /usr/local/bin/kubectl && \
