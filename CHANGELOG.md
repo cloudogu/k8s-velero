@@ -5,6 +5,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Changed
+- [#49] Update velero helm chart from 11.4.0 to 12.2.6 (now from `https://velero-io.github.io/helm-chart/`)
+- [#49] Use the official image `registry.k8s.io/kubectl` for the kubectl of the velero chart
+
+### Removed
+- [#49] Remove the custom image `k8s-velero-kubectl` and its `kubectl/Dockerfile`, the velero chart 12 no longer needs it
+
+### Security
+- [#49] Update velero to v1.18.5, velero-plugin-for-aws to v1.14.5 and kubectl to v1.35.12 to fix CVE-2026-111943 (Go `crypto/x509`)
 
 ## [v11.4.0-3] - 2026-09-22
 ### Changed
