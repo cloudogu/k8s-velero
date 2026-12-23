@@ -1,6 +1,6 @@
 dependencies:
 - name: velero
-  repository: https://vmware-tanzu.github.io/helm-charts/
-  version: 11.4.0
-digest: sha256:8c331abe685fcbea32e64c1a4138c5d0a5fa2e04ca5f88f06a68edfb38d1130e
-generated: "2026-03-09T08:53:42.394063472+01:00"
+  repository: https://velero-io.github.io/helm-chart/
+  version: 12.2.6
+digest: sha256:52f0d5591b651a3c57f421281c3fcef8dbfb6bd75318227e5beca5c72fd84b20
+generated: "2026-12-22T15:18:27.104472969+01:00"
