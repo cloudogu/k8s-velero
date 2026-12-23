@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [v12.2.6-1] - 2026-12-23
 ### Changed
 - [#49] Update velero helm chart from 11.4.0 to 12.2.6 (now from `https://velero-io.github.io/helm-chart/`)
 - [#49] Use the official image `registry.k8s.io/kubectl` for the kubectl of the velero chart
